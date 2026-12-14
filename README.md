@@ -11,7 +11,6 @@ It performs basic mathematical operations using Python functions.
 - Multiplication
 - Division
 - Square of a number
-- User input
 
 ## Concepts Used
 - Python Functions
